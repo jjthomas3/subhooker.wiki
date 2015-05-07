@@ -21,3 +21,12 @@ subHooker is a script-free pre-commit and post-commit hook package that substant
 * Supports Localization using standard I18N message bundles.
 
 **subHooker Requires Java 1.6 Minimum**
+
+## Tested on:
+* Fedora Core 14
+* Fedora Core 15
+* Windows 7
+* Windows Server 2008
+* Windows Server 2008 R2
+* Windows Vista
+* Windows XP
