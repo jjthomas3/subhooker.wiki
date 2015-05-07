@@ -8,16 +8,16 @@ subHooker is a script-free pre-commit and post-commit hook package that substant
 
 * Supports standard logging modes (debug, info, warn, error)
 * Pre-commit hook features
-* Enforce required commit message, configurable
-* Enforce minimal commit message length, configurable
-* Enforce required work, defect, or backlog item, configurable using standard Java RegEX
+   * Enforce required commit message, configurable
+   * Enforce minimal commit message length, configurable
+   * Enforce required work, defect, or backlog item, configurable using standard Java RegEX
 * Post-commit hook features
-* Configurable email template system, for both plain and html e-mail.
-* Post-commit hook email is configurable:
-   * Turn Diff on or off
-   * Turn Change List (Changed Paths) on off.
-   * Plain Text or HTML Based e-mail.
-* Email client built in, simply configure the SMTP preferences in properties file (useful for Windows systems).
+   * Configurable email template system, for both plain and html e-mail.
+   * Post-commit hook email is configurable:
+       * Turn Diff on or off
+       * Turn Change List (Changed Paths) on off.
+       * Plain Text or HTML Based e-mail.
+    * Email client built in, simply configure the SMTP preferences in properties file (useful for Windows systems).
 * Supports Localization using standard I18N message bundles.
 
 **subHooker Requires Java 1.6 Minimum**
