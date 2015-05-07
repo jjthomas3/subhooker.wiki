@@ -8,7 +8,7 @@ subHooker is a script-free pre-commit and post-commit hook package that substant
 
 * Supports standard logging modes (debug, info, warn, error)
 * Pre-commit hook features
-** Enforce required commit message, configurable
+* ** Enforce required commit message, configurable
 ** Enforce minimal commit message length, configurable
 ** Enforce required work, defect, or backlog item, configurable using standard Java RegEX
 * Post-commit hook features
